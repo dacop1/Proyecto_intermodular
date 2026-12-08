@@ -1,0 +1,35 @@
+@startmindmap
+<style>
+mindmapDiagram {
+  node { MaximumWidth 180 }
+}
+</style>
+
+* Login
+** Home
+*** Inventario
+**** Listado y búsqueda
+***** Detalle de material
+***** Nuevo / editar material (A)
+**** Registrar salida
+**** Registrar entrada (A)
+**** Historial de movimientos (A)
+**** Categorías y proveedores (A)
+*** Obras (A)
+**** Listado de obras
+***** Ficha de obra
+****** Presupuesto y líneas
+****** Exportar PDF
+****** Presupuestado vs gastado
+*** Clientes (A)
+**** Listado de clientes
+***** Ficha de cliente
+*** Finanzas (A)
+**** Resumen de caja
+**** Gastos (lo que sale)
+**** Ingresos (lo que entra)
+**** Balance por obra
+*** Dashboard (A)
+*** Usuarios (A)
+**** Listado y nuevo usuario
+@endmindmap

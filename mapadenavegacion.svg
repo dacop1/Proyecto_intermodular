@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="MINDMAP" height="759px" preserveAspectRatio="none" style="width:879px;height:759px;background:#FFFFFF;" version="1.1" viewBox="0 0 879 759" width="879px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="54.2549" x="10" y="360.0586"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34.2549" x="20" y="384.5918">Login</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="57.3447" x="114.2549" y="360.0586"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="37.3447" x="124.2549" y="384.5918">Home</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="81.4824" x="221.5996" y="158.4258"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61.4824" x="231.5996" y="182.959">Inventario</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="141.4268" x="353.082" y="48.8047"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.1445" x="363.082" y="73.3379">Listado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="408.2266" y="73.3379"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="7" x="412.1162" y="73.3379">y</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="419.1162" y="73.3379"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61.5029" x="423.0059" y="73.3379">búsqueda</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="136.7236" x="544.5088" y="20"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43.5791" x="554.5088" y="44.5332">Detalle</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="598.0879" y="44.5332"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="601.9775" y="44.5332">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="617.5498" y="44.5332"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49.793" x="621.4395" y="44.5332">material</text>
+        <path d="M494.5088,67.6094 L504.5088,67.6094 C519.5088,67.6094 519.5088,38.8047 534.5088,38.8047 L544.5088,38.8047" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="183.3926" x="544.5088" y="77.6094"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="40.4688" x="554.5088" y="102.1426">Nuevo</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="594.9775" y="102.1426"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="598.8672" y="102.1426">/</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="602.7568" y="102.1426"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="35.0205" x="606.6465" y="102.1426">editar</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="641.667" y="102.1426"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49.793" x="645.5566" y="102.1426">material</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="695.3496" y="102.1426"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="699.2393" y="102.1426">(A)</text>
+        <path d="M494.5088,67.6094 L504.5088,67.6094 C519.5088,67.6094 519.5088,96.4141 534.5088,96.4141 L544.5088,96.4141" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M303.082,177.2305 L313.082,177.2305 C328.082,177.2305 328.082,67.6094 343.082,67.6094 L353.082,67.6094" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="117.2617" x="353.082" y="106.4141"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="56.793" x="363.082" y="130.9473">Registrar</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="419.875" y="130.9473"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="36.5791" x="423.7646" y="130.9473">salida</text>
+        <path d="M303.082,177.2305 L313.082,177.2305 C328.082,177.2305 328.082,125.2188 343.082,125.2188 L353.082,125.2188" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="150.7168" x="353.082" y="164.0234"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="56.793" x="363.082" y="188.5566">Registrar</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="419.875" y="188.5566"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="47.4824" x="423.7646" y="188.5566">entrada</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="471.2471" y="188.5566"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="475.1367" y="188.5566">(A)</text>
+        <path d="M303.082,177.2305 L313.082,177.2305 C328.082,177.2305 328.082,182.8281 343.082,182.8281 L353.082,182.8281" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="195.0479" x="353.082" y="221.6328"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="50.5654" x="363.082" y="246.166">Historial</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="413.6475" y="246.166"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="417.5371" y="246.166">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="433.1094" y="246.166"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78.5791" x="436.999" y="246.166">movimientos</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="515.5781" y="246.166"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="519.4678" y="246.166">(A)</text>
+        <path d="M303.082,177.2305 L313.082,177.2305 C328.082,177.2305 328.082,240.4375 343.082,240.4375 L353.082,240.4375" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="55.2188" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="181.0889" x="353.082" y="279.2422"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68.4824" x="363.082" y="303.7754">Categorías</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="431.5645" y="303.7754"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="7" x="435.4541" y="303.7754">y</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="442.4541" y="303.7754"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="77.8271" x="446.3438" y="303.7754">proveedores</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="363.082" y="321.3848">(A)</text>
+        <path d="M303.082,177.2305 L313.082,177.2305 C328.082,177.2305 328.082,306.8516 343.082,306.8516 L353.082,306.8516" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,177.2305 211.5996,177.2305 L221.5996,177.2305" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="80.6758" x="221.5996" y="412.0703"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="38.124" x="231.5996" y="436.6035">Obras</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="269.7236" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="273.6133" y="436.6035">(A)</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="123.5166" x="352.2754" y="412.0703"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.1445" x="362.2754" y="436.6035">Listado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="407.4199" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="411.3096" y="436.6035">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="426.8818" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="35.0205" x="430.7715" y="436.6035">obras</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="105.6064" x="525.792" y="412.0703"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34.2344" x="535.792" y="436.6035">Ficha</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="570.0264" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="573.916" y="436.6035">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="589.4883" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="28.0205" x="593.3779" y="436.6035">obra</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="150.7441" x="681.3984" y="354.4609"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78.6064" x="691.3984" y="378.9941">Presupuesto</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="770.0049" y="378.9941"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="7" x="773.8945" y="378.9941">y</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="780.8945" y="378.9941"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="37.3584" x="784.7842" y="378.9941">líneas</text>
+        <path d="M631.3984,430.875 L641.3984,430.875 C656.3984,430.875 656.3984,373.2656 671.3984,373.2656 L681.3984,373.2656" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="104.7998" x="681.3984" y="412.0703"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="52.9102" x="691.3984" y="436.6035">Exportar</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="744.3086" y="436.6035"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="28" x="748.1982" y="436.6035">PDF</text>
+        <path d="M631.3984,430.875 L641.3984,430.875 C656.3984,430.875 656.3984,430.875 671.3984,430.875 L681.3984,430.875" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="185.7783" x="681.3984" y="469.6797"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94.1787" x="691.3984" y="494.2129">Presupuestado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="785.5771" y="494.2129"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="14" x="789.4668" y="494.2129">vs</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="803.4668" y="494.2129"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="49.8203" x="807.3564" y="494.2129">gastado</text>
+        <path d="M631.3984,430.875 L641.3984,430.875 C656.3984,430.875 656.3984,488.4844 671.3984,488.4844 L681.3984,488.4844" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M475.792,430.875 L485.792,430.875 C500.792,430.875 500.792,430.875 515.792,430.875 L525.792,430.875" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M302.2754,430.875 L312.2754,430.875 C327.2754,430.875 327.2754,430.875 342.2754,430.875 L352.2754,430.875" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,430.875 211.5996,430.875 L221.5996,430.875" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="93.1309" x="221.5996" y="527.2891"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="50.5791" x="231.5996" y="551.8223">Clientes</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="282.1787" y="551.8223"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="286.0684" y="551.8223">(A)</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="135.9648" x="364.7305" y="527.2891"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.1445" x="374.7305" y="551.8223">Listado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="419.875" y="551.8223"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="423.7646" y="551.8223">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="439.3369" y="551.8223"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="47.4688" x="443.2266" y="551.8223">clientes</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="118.0547" x="550.6953" y="527.2891"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34.2344" x="560.6953" y="551.8223">Ficha</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="594.9297" y="551.8223"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="15.5723" x="598.8193" y="551.8223">de</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="614.3916" y="551.8223"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="40.4688" x="618.2813" y="551.8223">cliente</text>
+        <path d="M500.6953,546.0938 L510.6953,546.0938 C525.6953,546.0938 525.6953,546.0938 540.6953,546.0938 L550.6953,546.0938" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M314.7305,546.0938 L324.7305,546.0938 C339.7305,546.0938 339.7305,546.0938 354.7305,546.0938 L364.7305,546.0938" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,546.0938 211.5996,546.0938 L221.5996,546.0938" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="86.9033" x="221.5996" y="584.8984"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="44.3516" x="231.5996" y="609.4316">Gastos</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="275.9512" y="609.4316"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="279.8408" y="609.4316">(A)</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="156.2061" x="358.5029" y="584.8984"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.1445" x="368.5029" y="609.4316">Listado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="413.6475" y="609.4316"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="7" x="417.5371" y="609.4316">y</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="424.5371" y="609.4316"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="38.1445" x="428.4268" y="609.4316">nuevo</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="466.5713" y="609.4316"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="34.248" x="470.4609" y="609.4316">gasto</text>
+        <path d="M308.5029,603.7031 L318.5029,603.7031 C333.5029,603.7031 333.5029,603.7031 348.5029,603.7031 L358.5029,603.7031" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,603.7031 211.5996,603.7031 L221.5996,603.7031" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="111.041" x="221.5996" y="642.5078"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68.4893" x="231.5996" y="667.041">Dashboard</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="300.0889" y="667.041"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="303.9785" y="667.041">(A)</text>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,661.3125 211.5996,661.3125 L221.5996,661.3125" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="97.793" x="221.5996" y="700.1172"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="55.2412" x="231.5996" y="724.6504">Usuarios</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="286.8408" y="724.6504"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="18.6621" x="290.7305" y="724.6504">(A)</text>
+        <rect fill="#F1F1F1" height="37.6094" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:1.5;" width="167.875" x="369.3926" y="700.1172"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.1445" x="379.3926" y="724.6504">Listado</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="424.5371" y="724.6504"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="7" x="428.4268" y="724.6504">y</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="435.4268" y="724.6504"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="38.1445" x="439.3164" y="724.6504">nuevo</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="3.8896" x="477.4609" y="724.6504"> </text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.917" x="481.3506" y="724.6504">usuario</text>
+        <path d="M319.3926,718.9219 L329.3926,718.9219 C344.3926,718.9219 344.3926,718.9219 359.3926,718.9219 L369.3926,718.9219" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M171.5996,378.8633 L181.5996,378.8633 C196.5996,378.8633 196.5996,718.9219 211.5996,718.9219 L221.5996,718.9219" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <path d="M64.2549,378.8633 L74.2549,378.8633 C89.2549,378.8633 89.2549,378.8633 104.2549,378.8633 L114.2549,378.8633" fill="none" style="stroke:#181818;stroke-width:1;"/>
+        <!--SRC=[VLBRRjf047tVhvX7i9G44ArI54LfkIID84K1qkS1JyrAzWxTYnKKvPFo0ttbnpfh38dIg4_spfbpcTsvSXwjBxH92zoe2-UtELsg-ZpGc5aiu4a164u9dc22Zxe8nK-T-ZMqprlmh9xLnLdDKmcCETD69GdSS47oJU2xASc8Y-Pub0ujdYd35fQxF-vte1Gh8841USnp0d4gq9FLcDV8NQ2IuGmerQ9qHA7njRaNlQTCPArW3dDTAxwfIWABARuIRWJWIYEwSQaBBJtiNZlwOfAntRsWawmRooLHofQEBV1ZQV4DuJ2O2794wkmZlLhZeRYl9J0LdR099254FD-z63eG4XW-RjZ6EQU3qR-4Q54woB3whOBqynYUFiwogi7tSUfw9N0jOlm1VGkcklbejhSQe5il6Mrwl8M52_5n_yCE-mvrHR9MzQgfQOx6BoPZACawpGRQfvrMvzDfkzMO1u8xBg7LbHNhTLgzxXVe3-SGyQPgN4_7u3ZObMnAV5wz35u4ckeMIuJxOBmkg0Vnr9XFcZ0R7eemDAMsR0ePNDq-JFPDigf-jc5VDN_kddpJ7cPa9HSyJDI0Vc78lL1Nd6gJzM0n7vsSgp6QB60cHdArVHO3k-t1SFON]-->
+    </g>
+</svg>
