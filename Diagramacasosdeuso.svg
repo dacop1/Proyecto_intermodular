@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="DESCRIPTION" height="831px" preserveAspectRatio="none" style="width:993px;height:831px;background:#FFFFFF;" version="1.1" viewBox="0 0 993 831" width="993px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--cluster Electro Inventario Copete-->
+        <g class="cluster" data-entity="Electro Inventario Copete" data-source-line="14" data-uid="ent0005" id="cluster_Electro Inventario Copete">
+            <rect fill="none" height="818" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:1;" width="666" x="321" y="7"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="169.5928" x="569.2036" y="23.5332">Electro Inventario Copete</text>
+        </g>
+        <!--entity UC01-->
+        <g class="entity" data-entity="UC01" data-source-line="15" data-uid="ent0006" id="entity_UC01">
+            <ellipse cx="459.2728" cy="588.9517" fill="#FFFFFF" rx="60.7728" ry="15.4517" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="81.7031" x="418.4213" y="594.2564">Iniciar sesión</text>
+        </g>
+        <!--entity UC02-->
+        <g class="entity" data-entity="UC02" data-source-line="16" data-uid="ent0007" id="entity_UC02">
+            <ellipse cx="459.4163" cy="631.9517" fill="#FFFFFF" rx="62.4163" ry="15.4517" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84.0273" x="417.4026" y="637.2564">Cerrar sesión</text>
+        </g>
+        <!--entity UC03-->
+        <g class="entity" data-entity="UC03" data-source-line="17" data-uid="ent0008" id="entity_UC03">
+            <ellipse cx="459.5943" cy="681.8189" fill="#FFFFFF" rx="99.5943" ry="22.3189" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="171.958" x="373.6153" y="687.1235">Cambiar modo claro/oscuro</text>
+        </g>
+        <!--entity UC04-->
+        <g class="entity" data-entity="UC04" data-source-line="18" data-uid="ent0009" id="entity_UC04">
+            <ellipse cx="459.7478" cy="791.2496" fill="#FFFFFF" rx="79.2478" ry="18.2496" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124.5098" x="397.493" y="796.5543">Consultar inventario</text>
+        </g>
+        <!--entity UC06-->
+        <g class="entity" data-entity="UC06" data-source-line="19" data-uid="ent0010" id="entity_UC06">
+            <ellipse cx="459.4043" cy="739.1809" fill="#FFFFFF" rx="98.9043" ry="22.1809" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="170.4063" x="374.2012" y="744.4855">Registrar salida de material</text>
+        </g>
+        <!--entity UC12-->
+        <g class="entity" data-entity="UC12" data-source-line="21" data-uid="ent0011" id="entity_UC12">
+            <ellipse cx="459.655" cy="314.131" fill="#FFFFFF" rx="96.155" ry="21.631" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="164.1924" x="377.5588" y="319.4357">Registrar entrada de stock</text>
+        </g>
+        <!--entity UC10-->
+        <g class="entity" data-entity="UC10" data-source-line="22" data-uid="ent0012" id="entity_UC10">
+            <ellipse cx="459.6599" cy="366.132" fill="#FFFFFF" rx="81.1599" ry="18.632" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129.165" x="395.0773" y="371.4367">Gestionar materiales</text>
+        </g>
+        <!--entity UC11-->
+        <g class="entity" data-entity="UC11" data-source-line="23" data-uid="ent0013" id="entity_UC11">
+            <ellipse cx="459.6737" cy="423.9347" fill="#FFFFFF" rx="122.6737" ry="26.9347" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="222.5645" x="348.3915" y="429.2394">Gestionar categorías y proveedores</text>
+        </g>
+        <!--entity UC13-->
+        <g class="entity" data-entity="UC13" data-source-line="24" data-uid="ent0014" id="entity_UC13">
+            <ellipse cx="459.6925" cy="489.1385" fill="#FFFFFF" rx="118.6925" ry="26.1385" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="213.9785" x="352.7033" y="494.4432">Consultar historial de movimientos</text>
+        </g>
+        <!--entity UC14-->
+        <g class="entity" data-entity="UC14" data-source-line="25" data-uid="ent0015" id="entity_UC14">
+            <ellipse cx="459.3351" cy="543.767" fill="#FFFFFF" rx="71.8351" ry="16.767" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105.834" x="406.4181" y="549.0717">Gestionar gastos</text>
+        </g>
+        <!--entity UC15-->
+        <g class="entity" data-entity="UC15" data-source-line="26" data-uid="ent0016" id="entity_UC15">
+            <ellipse cx="459.254" cy="60.7508" fill="#FFFFFF" rx="74.254" ry="17.2508" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112.0547" x="403.2266" y="66.0555">Gestionar clientes</text>
+        </g>
+        <!--entity UC17-->
+        <g class="entity" data-entity="UC17" data-source-line="27" data-uid="ent0017" id="entity_UC17">
+            <ellipse cx="459.4712" cy="106.7942" fill="#FFFFFF" rx="69.4712" ry="16.2942" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99.6064" x="409.668" y="112.0989">Gestionar obras</text>
+        </g>
+        <!--entity UC19-->
+        <g class="entity" data-entity="UC19" data-source-line="28" data-uid="ent0018" id="entity_UC19">
+            <ellipse cx="459.3804" cy="155.7761" fill="#FFFFFF" rx="89.3804" ry="20.2761" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="148.6406" x="385.0601" y="161.0808">Gestionar presupuestos</text>
+        </g>
+        <!--entity UC09-->
+        <g class="entity" data-entity="UC09" data-source-line="29" data-uid="ent0019" id="entity_UC09">
+            <ellipse cx="459.4659" cy="209.9932" fill="#FFFFFF" rx="95.4659" ry="21.4932" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="162.627" x="378.1524" y="215.2979">Gestionar usuarios y roles</text>
+        </g>
+        <!--entity UC21-->
+        <g class="entity" data-entity="UC21" data-source-line="30" data-uid="ent0020" id="entity_UC21">
+            <ellipse cx="459.4935" cy="262.1987" fill="#FFFFFF" rx="81.4935" ry="18.6987" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129.9717" x="394.5076" y="267.5034">Consultar dashboard</text>
+        </g>
+        <!--entity UC05-->
+        <g class="entity" data-entity="UC05" data-source-line="32" data-uid="ent0021" id="entity_UC05">
+            <ellipse cx="850.0949" cy="791.119" fill="#FFFFFF" rx="68.5949" ry="16.119" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="97.2549" x="801.4675" y="796.4237">Buscar material</text>
+        </g>
+        <!--entity UC08-->
+        <g class="entity" data-entity="UC08" data-source-line="33" data-uid="ent0022" id="entity_UC08">
+            <ellipse cx="849.9443" cy="738.8889" fill="#FFFFFF" rx="99.9443" ry="22.3889" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="172.7441" x="763.5722" y="744.1935">Mostrar alerta de stock bajo</text>
+        </g>
+        <!--entity UC07-->
+        <g class="entity" data-entity="UC07" data-source-line="34" data-uid="ent0023" id="entity_UC07">
+            <ellipse cx="849.8843" cy="420.1769" fill="#FFFFFF" rx="68.8843" ry="16.1769" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.0342" x="800.8672" y="425.4815">Actualizar stock</text>
+        </g>
+        <!--entity UC16-->
+        <g class="entity" data-entity="UC16" data-source-line="35" data-uid="ent0024" id="entity_UC16">
+            <ellipse cx="850.0431" cy="60.8086" fill="#FFFFFF" rx="77.0431" ry="17.8086" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119.0684" x="790.5089" y="66.1133">Ver ficha de cliente</text>
+        </g>
+        <!--entity UC18-->
+        <g class="entity" data-entity="UC18" data-source-line="36" data-uid="ent0025" id="entity_UC18">
+            <ellipse cx="850.2258" cy="118.1452" fill="#FFFFFF" rx="121.2258" ry="26.6452" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="219.4473" x="740.5022" y="123.4498">Comparar presupuesto y gasto real</text>
+        </g>
+        <!--entity UC20-->
+        <g class="entity" data-entity="UC20" data-source-line="37" data-uid="ent0026" id="entity_UC20">
+            <ellipse cx="850.0329" cy="179.8066" fill="#FFFFFF" rx="102.0329" ry="22.8066" style="stroke:#333333;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="177.4199" x="761.323" y="185.1113">Exportar presupuesto a PDF</text>
+        </g>
+        <!--entity Emp-->
+        <g class="entity" data-entity="Emp" data-source-line="10" data-uid="ent0002" id="entity_Emp">
+            <ellipse cx="37.5205" cy="632.5" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/>
+            <path d="M37.5205,640.5 L37.5205,667.5 M24.5205,648.5 L50.5205,648.5 M37.5205,667.5 L24.5205,682.5 M37.5205,667.5 L50.5205,682.5" fill="none" style="stroke:#181818;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="63.041" x="6" y="698.5332">Empleado</text>
+        </g>
+        <!--entity Adm-->
+        <g class="entity" data-entity="Adm" data-source-line="11" data-uid="ent0003" id="entity_Adm">
+            <ellipse cx="203.1826" cy="283.5" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/>
+            <path d="M203.1826,291.5 L203.1826,318.5 M190.1826,299.5 L216.1826,299.5 M203.1826,318.5 L190.1826,333.5 M203.1826,318.5 L216.1826,333.5" fill="none" style="stroke:#181818;stroke-width:0.5;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86.3652" x="160" y="349.5332">Administrador</text>
+        </g>
+        <!--reverse link Emp to Adm-->
+        <g class="link" data-entity-1="Emp" data-entity-2="Adm" data-source-line="12" data-uid="lnk4" id="link_Emp_Adm">
+            <path d="M64.4165,607.6802 C95.8765,540.5302 152.25,420.19 183.71,353.03" fill="none" id="Emp-backto-Adm" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="none" points="56.78,623.98,69.8498,610.2257,58.9832,605.1347,56.78,623.98" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Emp to UC01-->
+        <g class="link" data-entity-1="Emp" data-entity-2="UC01" data-source-line="40" data-uid="lnk27" id="link_Emp_UC01">
+            <path d="M69.29,655.72 C82.95,652.58 99.25,648.96 114,646 C216.98,625.36 332.4244,607.4267 400.1244,597.4267" fill="none" id="Emp-to-UC01" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="406.06,596.55,396.5721,593.9081,401.1137,597.2806,397.7411,601.8222,406.06,596.55" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Emp to UC02-->
+        <g class="link" data-entity-1="Emp" data-entity-2="UC02" data-source-line="41" data-uid="lnk28" id="link_Emp_UC02">
+            <path d="M69.34,659.98 C83.02,658.68 99.3,657.19 114,656 C213.79,647.9 324.0023,640.5333 392.7323,636.1333" fill="none" id="Emp-to-UC02" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="398.72,635.75,389.4828,632.3332,393.7302,636.0694,389.9939,640.3168,398.72,635.75" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Emp to UC03-->
+        <g class="link" data-entity-1="Emp" data-entity-2="UC03" data-source-line="42" data-uid="lnk29" id="link_Emp_UC03">
+            <path d="M69.04,664.38 C129.64,667.12 261.3461,673.0786 355.6461,677.3486" fill="none" id="Emp-to-UC03" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="361.64,677.62,352.8302,673.217,356.6451,677.3938,352.4683,681.2088,361.64,677.62" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Emp to UC04-->
+        <g class="link" data-entity-1="Emp" data-entity-2="UC04" data-source-line="43" data-uid="lnk30" id="link_Emp_UC04">
+            <path d="M69.12,676.91 C119.15,699.1 221.96,742.51 313,767 C337.6,773.62 359.1302,777.8051 383.5002,781.5651" fill="none" id="Emp-to-UC04" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="389.43,782.48,381.1452,777.1544,384.4885,781.7176,379.9253,785.0609,389.43,782.48" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Emp to UC06-->
+        <g class="link" data-entity-1="Emp" data-entity-2="UC06" data-source-line="44" data-uid="lnk31" id="link_Emp_UC06">
+            <path d="M69.04,668.53 C134.17,680.31 282.4559,707.1414 376.1059,724.0914" fill="none" id="Emp-to-UC06" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="382.01,725.16,373.8663,719.6211,377.0899,724.2695,372.4415,727.4932,382.01,725.16" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC12-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC12" data-source-line="45" data-uid="lnk32" id="link_Adm_UC12">
+            <path d="M246.03,314 C277.86,314 316.87,314 357.27,314" fill="none" id="Adm-to-UC12" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="363.27,314,354.27,310,358.27,314,354.27,318,363.27,314" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC10-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC10" data-source-line="46" data-uid="lnk33" id="link_Adm_UC10">
+            <path d="M246.02,325.17 C266.2,330.33 290.77,336.34 313,341 C338.71,346.39 361.2418,350.4824 386.1118,354.6324" fill="none" id="Adm-to-UC10" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="392.03,355.62,383.8111,350.1932,387.0982,354.797,382.4944,358.0841,392.03,355.62" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC11-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC11" data-source-line="47" data-uid="lnk34" id="link_Adm_UC11">
+            <path d="M246.01,348.91 C265.37,363.48 289.29,379.44 313,390 C328.76,397.02 340.3507,401.1512 357.4607,405.6912" fill="none" id="Adm-to-UC11" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="363.26,407.23,355.5869,401.0556,358.4272,405.9477,353.5352,408.788,363.26,407.23" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC13-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC13" data-source-line="48" data-uid="lnk35" id="link_Adm_UC13">
+            <path d="M223.73,353.31 C242.28,386.15 273.13,431.56 313,457 C326.08,465.35 335.2755,469.8076 350.4955,474.3976" fill="none" id="Adm-to-UC13" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="356.24,476.13,348.7782,469.7018,351.453,474.6863,346.4684,477.361,356.24,476.13" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC14-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC14" data-source-line="49" data-uid="lnk36" id="link_Adm_UC14">
+            <path d="M213.16,353.1 C226.52,400.87 256.2,480.33 313,521 C334.42,536.34 356.18,542.4509 381.69,545.0109" fill="none" id="Adm-to-UC14" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="387.66,545.61,379.1044,540.7313,382.685,545.1107,378.3056,548.6913,387.66,545.61" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC15-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC15" data-source-line="50" data-uid="lnk37" id="link_Adm_UC15">
+            <path d="M210.94,274.75 C222.41,222.35 250.56,130.73 313,84 C333.47,68.68 354.1841,62.4492 379.1041,59.7792" fill="none" id="Adm-to-UC15" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="385.07,59.14,375.6951,56.1216,380.0985,59.6727,376.5474,64.076,385.07,59.14" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC17-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC17" data-source-line="51" data-uid="lnk38" id="link_Adm_UC17">
+            <path d="M215.79,274.72 C230.93,231.55 261.57,163.75 313,129 C335.44,113.84 358.2627,107.9809 384.3127,105.7109" fill="none" id="Adm-to-UC17" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="390.29,105.19,380.9767,101.9864,385.3089,105.6241,381.6712,109.9562,390.29,105.19" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC19-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC19" data-source-line="52" data-uid="lnk39" id="link_Adm_UC19">
+            <path d="M225.74,274.88 C244.73,244.56 275.15,204.11 313,182 C330.95,171.52 346.2064,166.1848 366.7464,162.2648" fill="none" id="Adm-to-UC19" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="372.64,161.14,363.0497,158.8981,367.7286,162.0773,364.5494,166.7563,372.64,161.14" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC09-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC09" data-source-line="53" data-uid="lnk40" id="link_Adm_UC09">
+            <path d="M246.23,277.7 C265.45,262.94 289.2,247.04 313,237 C331.94,229.01 347.361,224.5289 367.711,220.5589" fill="none" id="Adm-to-UC09" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="373.6,219.41,364.0006,217.2073,368.6925,220.3674,365.5324,225.0593,373.6,219.41" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--link Adm to UC21-->
+        <g class="link" data-entity-1="Adm" data-entity-2="UC21" data-source-line="54" data-uid="lnk41" id="link_Adm_UC21">
+            <path d="M246.24,302.23 C266.36,296.85 290.82,290.67 313,286 C338.18,280.7 360.0852,276.8068 384.6152,272.8868" fill="none" id="Adm-to-UC21" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="390.54,271.94,381.0216,269.4103,385.6026,272.729,382.284,277.3101,390.54,271.94" style="stroke:#181818;stroke-width:1;"/>
+        </g>
+        <!--reverse link UC04 to UC05-->
+        <g class="link" data-entity-1="UC04" data-entity-2="UC05" data-source-line="56" data-uid="lnk42" id="link_UC04_UC05">
+            <path d="M544.65,791 C615.78,791 713.71,791 781.35,791" fill="none" id="UC04-backto-UC05" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="538.65,791,547.65,795,543.65,791,547.65,787,538.65,791" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53.4917" x="629" y="787.4951">«extend»</text>
+        </g>
+        <!--reverse link UC06 to UC08-->
+        <g class="link" data-entity-1="UC06" data-entity-2="UC08" data-source-line="57" data-uid="lnk43" id="link_UC06_UC08">
+            <path d="M564.53,739 C623.09,739 691.25,739 749.98,739" fill="none" id="UC06-backto-UC08" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="558.53,739,567.53,743,563.53,739,567.53,735,558.53,739" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53.4917" x="629" y="735.4951">«extend»</text>
+        </g>
+        <!--link UC06 to UC07-->
+        <g class="link" data-entity-1="UC06" data-entity-2="UC07" data-source-line="58" data-uid="lnk44" id="link_UC06_UC07">
+            <path d="M543.13,727.05 C556.66,723.13 570.12,717.92 582,711 C707.9,637.67 805.6053,490.6737 836.2453,441.1037" fill="none" id="UC06-to-UC07" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="839.4,436,831.2655,441.5525,836.7711,440.2531,838.0704,445.7587,839.4,436" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="55.6563" x="628" y="628.4951">«include»</text>
+        </g>
+        <!--link UC12 to UC07-->
+        <g class="link" data-entity-1="UC12" data-entity-2="UC07" data-source-line="59" data-uid="lnk45" id="link_UC12_UC07">
+            <path d="M530.09,328.6 C547.12,332.41 565.26,336.67 582,341 C662.96,361.95 750.7075,388.8565 802.8075,405.2765" fill="none" id="UC12-to-UC07" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="808.53,407.08,801.1486,400.5597,803.7612,405.5771,798.7439,408.1897,808.53,407.08" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="55.6563" x="628" y="351.4951">«include»</text>
+        </g>
+        <!--reverse link UC15 to UC16-->
+        <g class="link" data-entity-1="UC15" data-entity-2="UC16" data-source-line="60" data-uid="lnk46" id="link_UC15_UC16">
+            <path d="M540.03,61 C608.33,61 703.63,61 772.78,61" fill="none" id="UC15-backto-UC16" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="534.03,61,543.03,65,539.03,61,543.03,57,534.03,61" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53.4917" x="629" y="57.4951">«extend»</text>
+        </g>
+        <!--reverse link UC17 to UC18-->
+        <g class="link" data-entity-1="UC17" data-entity-2="UC18" data-source-line="61" data-uid="lnk47" id="link_UC17_UC18">
+            <path d="M534.6176,109.0997 C590.1076,110.6697 663.8,112.76 729.81,114.63" fill="none" id="UC17-backto-UC18" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="528.62,108.93,537.5033,113.1829,533.618,109.0714,537.7295,105.1861,528.62,108.93" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53.4917" x="629" y="108.4951">«extend»</text>
+        </g>
+        <!--reverse link UC19 to UC20-->
+        <g class="link" data-entity-1="UC19" data-entity-2="UC20" data-source-line="62" data-uid="lnk48" id="link_UC19_UC20">
+            <path d="M552.2286,161.6692 C612.8986,165.4092 688.37,170.08 751.51,173.98" fill="none" id="UC19-backto-UC20" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;"/>
+            <polygon fill="#181818" points="546.24,161.3,554.9768,165.8462,551.2305,161.6076,555.4691,157.8613,546.24,161.3" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53.4917" x="629" y="163.4951">«extend»</text>
+        </g>
+        <!--SRC=[VLJBRjim4BphAnRksQxaPrmO0H8tAN8eK1HexxIuaLbBN659kUdhathg9-J7IZAIJILgTTBip2vdTocLU6_14h0gzXQaOioj8fsOWzArO561sGj9NvKku5wK1YD6aqI3DMJJACX27tnmdKR1nc0k3CAF1E1Qv8U2gT5oIoKnlBeDZsU89N8RdOKd-PKa8hSkCBgfwXATbH480mvqyIjPAQsCPSTn85qaSGBO_1mxvteS0edlJEYYH5UgTEzCSAUFgArWHR2b6YsEWiFExUXEgrm91eD6FVxHeVYdRPh5cYqolvHCUn9HxNoPYYH1NWgcrsJoXgbJptfgqgOfdIjG9tkTS1uBFs8HsdQ7Yr990HAX4XPPYR9BM2R36QwkcrT8CPRoGwlFUhxVeV5tmJjlowBfXEcmC7V2WlZnjrDzWvhfYEZMSixBXblTEr_aJmXDq55LobcaKzfi-BX2c4Wq_uUdqjSwMrWCosZ7ugHP3MjgrqbJDnYVkXwMDgRnc_DZO3eFBbqF3q0Aiz-HODdgfbblSzUDoQCzTCLwhRodfzswDR4zhnPsuilf0bt42LUvRTpD-UvlK7G9qbxpdv7XNkNxKB0TPTVwijzBvJ_stf1Sys55m7WodVKyt3pKnFPPbe0FRs-xGQJ-7-0_v_7uykdhYy0q1hCOp6EmJDmle0NkZaSWZK4MWraCvZ5On60LWtK4qXZuTNfJi9bCmkBW3Mms-61HoyjBJoqxwcA0can2nLMWbCxBHcBWikb_k4LRCbi-BvcjEkh5QTcwfQPfZ_eB]-->
+    </g>
+</svg>

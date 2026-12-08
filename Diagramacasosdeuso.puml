@@ -1,0 +1,64 @@
+@startuml
+left to right direction
+skinparam shadowing false
+skinparam nodesep 12
+skinparam ranksep 90
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #333333
+}
+
+actor "Empleado" as Emp
+actor "Administrador" as Adm
+Emp <|-down- Adm
+
+rectangle "Electro Inventario Copete" {
+  usecase "Iniciar sesión" as UC01
+  usecase "Cerrar sesión" as UC02
+  usecase "Cambiar modo claro/oscuro" as UC03
+  usecase "Consultar inventario" as UC04
+  usecase "Registrar salida de material" as UC06
+
+  usecase "Registrar entrada de stock" as UC12
+  usecase "Gestionar materiales" as UC10
+  usecase "Gestionar categorías y proveedores" as UC11
+  usecase "Consultar historial de movimientos" as UC13
+  usecase "Gestionar gastos" as UC14
+  usecase "Gestionar clientes" as UC15
+  usecase "Gestionar obras" as UC17
+  usecase "Gestionar presupuestos" as UC19
+  usecase "Gestionar usuarios y roles" as UC09
+  usecase "Consultar dashboard" as UC21
+
+  usecase "Buscar material" as UC05
+  usecase "Mostrar alerta de stock bajo" as UC08
+  usecase "Actualizar stock" as UC07
+  usecase "Ver ficha de cliente" as UC16
+  usecase "Comparar presupuesto y gasto real" as UC18
+  usecase "Exportar presupuesto a PDF" as UC20
+}
+
+Emp --> UC01
+Emp --> UC02
+Emp --> UC03
+Emp --> UC04
+Emp --> UC06
+Adm --> UC12
+Adm --> UC10
+Adm --> UC11
+Adm --> UC13
+Adm --> UC14
+Adm --> UC15
+Adm --> UC17
+Adm --> UC19
+Adm --> UC09
+Adm --> UC21
+
+UC04 <.. UC05 : <<extend>>
+UC06 <.. UC08 : <<extend>>
+UC06 ..> UC07 : <<include>>
+UC12 ..> UC07 : <<include>>
+UC15 <.. UC16 : <<extend>>
+UC17 <.. UC18 : <<extend>>
+UC19 <.. UC20 : <<extend>>
+@enduml
